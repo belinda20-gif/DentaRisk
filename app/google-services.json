@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "299792900977",
+    "project_id": "com-example-dentarisk-cf9d0",
+    "storage_bucket": "com-example-dentarisk-cf9d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:299792900977:android:9e810cf6a9320a84334cd0",
+        "android_client_info": {
+          "package_name": "com.example.dentarisk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsJiDXlkdanPCSWl-2_A076n6HYLLGKXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
